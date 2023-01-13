@@ -11,3 +11,6 @@ Ik kwam hierdoor op een korte lijst:
 - Zoek en of filter functie
 
 ## User stories
+Na mijn MVP te defineren ben ik begonnen met het opschrijven van user stories in mijn project board zodat ik later in de vorm van issues taken kan maken die passen bij de user story/stories. Ik heb per user story een rating gedaan doormiddel van T-Shirt sizing. Dit is iets wat we bij de les van Joost hebben geleerd en wat ik voor dit project eigen heb gemaakt om te kijken of ik het wat vond.
+
+[Project Board](https://github.com/users/DaanKorver/projects/3/views/1)
