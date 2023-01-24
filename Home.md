@@ -1,4 +1,5 @@
-Welkom op de wiki voor Korverfood.
+## Korverfood wiki
+Welkom op de wiki voor Korverfood. Kijk hier naar de dev lifecycle documentatie
 
 ### Neem een kijkje!
 - [👁️ Analyse fase](https://github.com/DaanKorver/lets-jam-webapplicatie/wiki/%F0%9F%91%81%EF%B8%8F-Analyse-fase)
