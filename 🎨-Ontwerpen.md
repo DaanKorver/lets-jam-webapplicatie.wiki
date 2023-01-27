@@ -4,8 +4,9 @@ Na de analyse fase ben ik begonnen met het schetsen op pen en papier. Dit deed i
 
 Ik had eerst een idee om een grote multipager te maken, maar nadat ik goed had nagedacht over mijn idee besefte ik dat het ook op 1 pagina kon doormiddel van een sidebar waar ik het gekozen recept kon displayen. Later in de bouwfase kwam ik erachter dat het misschien toch makkelijker was als ik een detail pagina had omdat het delen van een recept nu heel lastig ging aangezien de URL niet werd aangepast en alles door de client werd gerenderd.
 
-// Post papier schetsne
-
+![IMG_8502](https://user-images.githubusercontent.com/30351629/215042590-0470b106-8966-4281-8850-adcc153f1fc0.jpeg)
+![IMG_8503](https://user-images.githubusercontent.com/30351629/215042595-5775a8d6-91b3-436a-8b09-d17d25da2376.jpeg)
+![IMG_8501](https://user-images.githubusercontent.com/30351629/215042598-34f90935-d270-44c9-8866-285a259e290d.jpeg)
 
 ## Figma schetsen
 
